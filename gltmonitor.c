@@ -306,6 +306,7 @@ main(int argc, char *argv[])
       if (redisC) {
           printf("Connection error: %s\n", redisC->errstr);
           redisFree(redisC);
+          redisC = NULL;
         } else {
           printf("Connection error: can't allocate redis context\n");
       }
